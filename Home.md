@@ -1,6 +1,16 @@
 # Dart Battle
 *Amazon Alexa-hosted gameplay enhancement for battles with foam-based weaponry*
 
+* [Project Summary](#project-summary)
+  * [Fantasy Fulfillment](#fantasy-fulfillment)
+  * [Gameplay Clarification](#gameplay-clarification)
+  * [Team Assistance](#team-assistance)
+  * [Dynamic gameplay conditions](#dynamic-gameplay)
+  * [Record Keeping](#record-keeping)
+* [Stake Holders](#stake-holders)
+* [Solution](#solution)
+* [Tech Overview](#tech-overview)
+
 # Project Summary
 With three boys at home, there were plenty of foam-based battles with Nerf, Dart Zone, Air Warriors, etc. -- especially as we had to find ways for them to periodically disconnect from digital screens. Our house became the neighborhood destination for kids of all ages, and we would - at times - have a handful to a dozen or more kids running inside and out, foam darts flying all over.  Amusingly, the kids would often ask our Alexa devices to play soundtracks to movies or games while they battled, an attempt to make their gameplay more exciting.
 

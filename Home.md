@@ -88,4 +88,4 @@ Customer engagement can be stoked by providing content outside of the skill in t
 Creating content for the skill requires a significant amount of time and resources, including the hiring of voice actors. The skill must be able to generate income in order to be viable.  For this, premium content could be created, allowing users the option to expand their gameplay options with new themes, new stories and characters, and new player roles. Additionally, there is room for a brief audio advertisement as the battle loads, before the countdown to beginning the battle, or at the end of battle.  These ads could be created in partnership with sponsors that could provide Dart Battle with some revenue.
 
 # Tech Overview
-(summary of technical information)
+The best technical overview of the skill is provided by the [README.md](https://github.com/allenstetson/dartBattle/blob/master/README.md) in the repo. Please reference this for an up-to-date technical overview of the skill.

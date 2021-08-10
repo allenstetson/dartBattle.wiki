@@ -58,7 +58,22 @@ This core goal of the project includes:
 * Victories are tracked both for the day and for the lifetime of the skill
 
 # Stake Holders
-(project audience, people who care)
+Potential stakeholders - people who may benefit from this skill - include the following:
+
+### Young Adults
+While this skill does contain in-skill purchases and therefore cannot legally be labeled as a skill for children, the reality is that the core audience for this skill is likely those within the ages of 12-20.  This age group prioritizes relationships with friends, and is capable of imaginative play. Being able to cater to their gameplay needs will ultimately manifest in a successful implementation.
+
+Often, battles with foam-based weaponry make a special appearance at birthday parties. Finding some way of working a birthday greeting or birthday mode into the skill would be optimal. Such a mode might empower the birthday celebrant with special tasks, special powers, or allow them to be singled out to receive attention in some manner.
+
+### Foam-based Battle Arenas
+Companies that specialize in hosting arena battles for Nerf or other foam-based weaponry could easily stand to gain from employing this skill. They could leverage the skill's rules, battle structures, music, sound effects, events, and victory records in their business, broadcasting the audio from this skill within their arena.
+
+Partnerships might be struck to develop a customized skill mode that contains their branding, custom rules, custom events, and custom battle conditions.
+
+### Game and Film Brands
+Companies that have creative IP or brands could leverage the theming of this skill to reinforce their brand or property. Imagine a star-wars themed battle, or Overwatch themed battle with characters from the IP, music from the film or game, and events that recall features from their properties.
+
+### Foam-based Weaponry Manufacturers
 
 # Solution
 (how this project solves a problem or need)
